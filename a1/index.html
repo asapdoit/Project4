@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet"
+    href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f4f7;
+        }
+
+        .header{
+            background:#2563eb !important;
+            color:white !important;
+            border:none !important;
+        }
+
+        .hero{
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            text-align:center;
+            margin-top:15px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .hero img{
+            width:100%;
+            border-radius:12px;
+            margin-top:10px;
+        }
+
+        .btn{
+            background:#2563eb !important;
+            color:white !important;
+            border:none !important;
+            border-radius:25px !important;
+        }
+
+        .footer{
+            background:#111827 !important;
+            color:white !important;
+            text-align:center;
+            border:none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<div data-role="page">
+
+    <div data-role="header" class="header">
+
+        <h1>My Website</h1>
+
+        <div data-role="navbar">
+            <ul>
+                <li><a href="index.html" class="ui-btn-active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <div class="hero">
+
+            <h2>Welcome 👋</h2>
+
+            <p>
+                A simple and modern mobile website using jQuery Mobile.
+            </p>
+
+            <img src="https://imageio.forbes.com/specials-images/imageserve/61d52d4e3a76ed81ac034ea8/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds">
+
+            <a href="#popupInfo"
+            data-rel="popup"
+            class="ui-btn btn">
+            Explore
+            </a>
+
+        </div>
+
+        <!-- POPUP -->
+        <div data-role="popup"
+        id="popupInfo"
+        class="ui-content"
+        style="padding:20px; border-radius:10px;">
+
+            <h3>Hello 😊</h3>
+
+            <p>Welcome to our website.</p>
+
+            <a href="#"
+            data-rel="back"
+            class="ui-btn btn">
+            Close
+            </a>
+
+        </div>
+
+    </div>
+
+    <div data-role="footer" class="footer">
+        <h4>© 2026 Mobile Website</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

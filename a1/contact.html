@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet"
+    href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f4f7;
+        }
+
+        .header{
+            background:#2563eb !important;
+            color:white !important;
+            border:none !important;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:12px;
+            margin-top:15px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .btn{
+            background:#2563eb !important;
+            color:white !important;
+            border:none !important;
+            border-radius:25px !important;
+        }
+
+        input, textarea{
+            border-radius:10px !important;
+        }
+
+        .footer{
+            background:#111827 !important;
+            color:white !important;
+            text-align:center;
+            border:none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<div data-role="page">
+
+    <div data-role="header" class="header">
+
+        <h1>Contact</h1>
+
+        <div data-role="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="ui-btn-active">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <div class="card">
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Message</label>
+            <textarea placeholder="Enter Message"></textarea>
+
+            <button class="ui-btn btn">
+                Send Message
+            </button>
+
+        </div>
+
+    </div>
+
+    <div data-role="footer" class="footer">
+        <h4>Contact Page</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

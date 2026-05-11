@@ -1,0 +1,113 @@
+🔹 STEP 1: Create AWS Account
+Go to:
+Amazon Web Services (AWS)
+Sign up / Login
+Open AWS Management Console
+
+
+🔹 STEP 2: Install Required Tools
+Install Node.js
+
+Download from:
+Node.js Official Website
+
+Check:
+
+node -v
+npm -v
+Install AWS CLI
+
+AWS CLI Installation
+
+Check:
+
+aws --version
+Install Elastic Beanstalk CLI
+pip install awsebcli
+
+Check:
+
+eb --version
+
+
+🔹 STEP 3: Create Project Folder
+mkdir my-app
+cd my-app
+
+
+🔹 STEP 4: Create Node.js Application
+Create server.js
+const express = require('express');
+const app = express();
+
+app.use(express.static('public'));
+
+app.listen(3000, () => {
+    console.log("Server running on port 3000");
+});
+
+
+🔹 STEP 5: Install Express
+npm init -y
+npm install express
+
+
+🔹 STEP 6: Create Public Folder
+mkdir public
+Create public/index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elastic Beanstalk App</title>
+</head>
+<body>
+    <h1>My Web App is Live on AWS 🚀</h1>
+</body>
+</html>
+
+
+🔹 STEP 7: Initialize Git (Optional but Recommended)
+git init
+git add .
+git commit -m "first commit"
+
+
+🔹 STEP 8: Initialize Elastic Beanstalk
+eb init
+Select:
+Region (example: ap-south-1)
+Application name
+Platform: Node.js
+SSH: Yes/No
+
+
+🔹 STEP 9: Create Environment
+eb create my-app-env
+
+👉 AWS will automatically:
+
+Create EC2 server
+Setup environment
+Configure load balancer
+
+
+🔹 STEP 10: Deploy Application
+eb deploy
+
+
+🔹 STEP 11: Open Application in Browser
+eb open
+
+OR manually open link like:
+
+http://my-app-env.elasticbeanstalk.com
+🔹 STEP 12: Monitor Application
+eb status
+eb logs
+
+
+🔹 STEP 13: Update Application (After changes)
+eb deploy
+
+🔹 STEP 14: Terminate Environment (To stop billing)
+eb terminate
